@@ -1,11 +1,9 @@
+# n8nFlow.ai
 
-  # Select Tech Stack
+This is a code bundle for n8nFlow.ai. The original project is available at https://n8nflow.figma.site/.
 
-  This is a code bundle for Select Tech Stack. The original project is available at https://www.figma.com/design/EJno1F664RSscOq5iJOdEE/Select-Tech-Stack.
+## Running the code
 
-  ## Running the code
+Run `npm i` to install the dependencies.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+Run `npm run dev` to start the development server.
